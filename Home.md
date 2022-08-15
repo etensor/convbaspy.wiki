@@ -8,5 +8,5 @@ after you installed the required dependencies.
 
 ---
 
-### Goal: installable executable with pip
+### Goal: light installable executable with pip
 ### Progress: :-1:
